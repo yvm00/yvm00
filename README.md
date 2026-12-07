@@ -1,6 +1,14 @@
-<img src="./assets/hero.png" alt="Yana Mavlenko — Frontend Developer & Creative Coder" width="100%" />
+<img align="right" src="./assets/hero-img.png" width="50%" alt="Img" />
 
-<br />
+<img src="./assets/hero-text.svg" width="46%" alt="Frontend Developer / Creative Coder / UI Enthusiast" />
+
+
+<a href="https://t.me/sso_ur" title="@sso_ur"><img src="./assets/tg-btn.svg" height="30" alt="Telegram" /></a>
+<a href="mailto:yuna18178@gmail.com" title="yuna18178@gmail.com"><img src="./assets/email-btn.svg" height="30" alt="Email" /></a>
+
+<!-- Обязательный сброс обтекания перед следующей секцией -->
+<br clear="both" />
+
 
 ## 🎧 ✮⋆˙Tools and technologies
 Core & Languages
