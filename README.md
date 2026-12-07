@@ -1,9 +1,4 @@
-<p align="center">
-  <img style="width: 25%" src="/cat.jpg">
-</p>  
-<h1 align="center">Hi, I'm Yana 𐙚⋆.˚ </h1>
-<p align="center">~A frontend developer with a passion for design~</p>
-
+<img src="./assets/hero.svg" width="100%" />
 
 ## 🎧 ✮⋆˙Tools and technologies
 Core & Languages
