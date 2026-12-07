@@ -1,4 +1,6 @@
-<img src="./assets/hero.svg" width="100%" />
+<img src="./assets/hero.png" alt="Yana Mavlenko — Frontend Developer & Creative Coder" width="100%" />
+
+<br />
 
 ## 🎧 ✮⋆˙Tools and technologies
 Core & Languages
