@@ -7,5 +7,6 @@
 <p>
   <img src="./assets/stack.svg" align="left" width="100%" alt="stack" />
 </p>
-<p><img src="./assets/text.svg"  width="50.6%" alt="text" /><img src="./assets/space.png" width="31.4%" alt="space" /><a href="https://t.me/sso_ur"><img src="./assets/tg.svg" width="9.4%" alt="tg" /></a><a href="mailto:yuna18178@gmail.com"><img src="./assets/email.svg" width="8.6%" alt="email" /></a>
+<p>
+  <img src="./assets/text.svg"  width="82%" alt="text" /><a href="https://t.me/sso_ur"><img src="./assets/tg.svg" width="9.41%" alt="tg" /></a><a href="mailto:yuna18178@gmail.com"><img src="./assets/email.svg" width="8.59%" alt="email" /></a>
 </p>
