@@ -8,5 +8,5 @@
   <img src="./assets/stack.svg" align="left" width="100%" alt="stack" />
 </p>
 <p>
-   <img src="./assets/text.svg" width="80%" alt="text" /><a href="https://t.me/sso_ur"><img src="./assets/tg.svg" width="10%" alt="tg" /></a><a href="mailto:yuna18178@gmail.com"><img src="./assets/email.svg" width="10%" alt="email" /></a>
+   <a href='#'><img src="./assets/text.svg" width="80%" alt="text" /></a><a href="https://t.me/sso_ur"><img src="./assets/tg.svg" width="10%" alt="tg" /></a><a href="mailto:yuna18178@gmail.com"><img src="./assets/email.svg" width="10%" alt="email" /></a>
 </p>
