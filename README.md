@@ -1,5 +1,6 @@
 <p>
   <img src="./assets/hero.png" width="100%" alt="hero" />
+  <img src="./assets/hero.png" width="100%" alt="hero" />
 </p>
 <p>
   <img src="./assets/header1.svg" align="left" width="100%" alt="header1" /><a href="https://github.com"><img src="./assets/predubezhdai.png" align="left" width="50%" alt="predubezhdai" /></a><a href="https://github.com"><img src="./assets/box.png" align="left" width="50%" alt="box" /></a>
