@@ -1,8 +1,8 @@
 <p>
-  <img src="./assets/hero.png" align="left" width="100%" alt="hero" />
+  <img src="./assets/hero.png" width="100%" alt="hero" />
 </p>
 <p>
-  <img src="./assets/header1.svg" align="left" width="100%" alt="header1" /><a href="https://github.com/yvm00/predubezhdai"><img src="./assets/predubezhdai.png" width="50%" align="left" alt="predubezhdai" /></a><a href="https://github.com/yvm00/mystery-box"><img src="./assets/box.png" align="left" width="50%" alt="box" /></a>
+  <img src="./assets/header1.svg" align="left" width="100%" alt="header1" /><a href="https://github.com/yvm00/predubezhdai"><img src="./assets/predubezhdai.png" width="50%"  alt="predubezhdai" /></a><a href="https://github.com/yvm00/mystery-box"><img src="./assets/box.png"  width="50%" alt="box" /></a>
 </p>
 <p>
   <img src="./assets/stack.svg" align="left" width="100%" alt="stack" />
